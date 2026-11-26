@@ -30,7 +30,7 @@ Research Interests
 Selected Working Papers
 ======
 - **Zhou, B.**, Jabali. O., Liu, W., Schettini, T., Yang, H. The team orienteering problem with split visits and varying profit: Models and a branch-and-cut algorithm.
-- **Zhou, B.**, Cordeau. JF., Jans, R. The dynamic patrol routing problem.
+- **Zhou, B.**, Cordeau, JF., Jans, R. The dynamic patrol routing problem.
 - Jia, Z., **Zhou, B.**, Zeng, W., Yang, H. Joint UAV mission scheduling and detachable payload sharing in multi-hub inspection networks.
 - Zeng, J., **Zhou, B.**, Yang, H. Extra-seat sales in high-speed railway under demand uncertainty.
 - Lin, Y., **Zhou, B.**, Sun, X., Yang, H. Van–drone service network design with standard and priority orders under random arrivals. (Under review at *Transportation Research Part C: Emerging Technologies*.)
