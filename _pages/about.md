@@ -33,7 +33,6 @@ Selected Working Papers
 - **Zhou, B.**, Cordeau, JF., Jans, R. The dynamic patrol routing problem.
 - Jia, Z., **Zhou, B.**, Zeng, W., Yang, H. Joint UAV mission scheduling and detachable payload sharing in multi-hub inspection networks.
 - Zeng, J., **Zhou, B.**, Yang, H. Extra-seat sales in high-speed railway under demand uncertainty.
-- Yang, F., **Zhou, B.**, Zhou, X., Dai, Z., Wang, L., Wang, X., Ni, S. Adaptive large neighborhood search using customer–hub compatibility for UAV–UGV delivery with release times. (Submitted to *Computers & Industrial Engineering*.)
 - Lin, Y., **Zhou, B.**, Sun, X., Yang, H. Van–drone service network design with standard and priority orders under random arrivals. (Under review at *Transportation Research Part C: Emerging Technologies*.)
 - **Zhou, B.**, Zhang, Z., Lee, E., Yang, H., Liu, W. Equilibrium and cannibalization in dual-mode delivery platforms. (Under review, major revision at *Transportation Research Part E: Logistics and Transportation Review*.)
 - Lin, Y., **Zhou, B.**, Wang, H., Yang, H. Group-and-match vs. route-then-insert? Order dispatching in vehicle-based dual services. (Under review, major revision at *Transportation Research Part C: Emerging Technologies*.)
