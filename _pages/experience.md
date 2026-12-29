@@ -35,5 +35,5 @@ redirect_from:
 * FHKI Scholarship, *The Hong Kong Polytechnic University, 2019/20*
 
 **Academic Services**
-* Invited Reviewer for Transportation Science, Transportation Research Part C/E,  IISE Transactions, Transport Policy, Transportation Letters, Journal of Transportation Engineering, Aerospace Science and Technology, Reliability Engineering & Systems Safety.
+* Invited Reviewer for Transportation Science, Transportation Research Part C/E,  IISE Transactions, Transport Policy, Transportation Letters, Journal of Transportation Engineering, Aerospace Science and Technology, Reliability Engineering & Systems Safety, Journal of Transportation Engineering Part A.
 
