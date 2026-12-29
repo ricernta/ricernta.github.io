@@ -34,6 +34,7 @@ Selected Working Papers
 - Jia, Z., **Zhou, B.**, Zeng, W., Yang, H. Joint UAV mission scheduling and detachable payload sharing in multi-hub inspection networks.
 - Zeng, J., **Zhou, B.**, Yang, H. Extra-seat sales in high-speed railway under demand uncertainty.
 - Lin, Y., **Zhou, B.**, Sun, X., Yang, H. Van–drone service network design with standard and priority orders under random arrivals. (Under review at *Transportation Research Part C: Emerging Technologies*.)
+- Yang, F., **Zhou, B.**, Zhou, X., Dai, Z., Wang, L., Wang, X., Ni, S. Exploiting customer–hub compatibility for order consolidation in UAV–UGV delivery with release times. (Under review at *Transportation Research Part C: Emerging Technologies*.)
 - **Zhou, B.**, Zhang, Z., Lee, E., Yang, H., Liu, W. Equilibrium and cannibalization in dual-mode delivery platforms. (Under review, major revision at *Transportation Research Part E: Logistics and Transportation Review*.)
 - Lin, Y., **Zhou, B.**, Wang, H., Yang, H. Group-and-match vs. route-then-insert? Order dispatching in vehicle-based dual services. (Under review, major revision at *Transportation Research Part C: Emerging Technologies*.)
 - Shi, Z., Zhang, Z., Huang, J., **Zhou, B.**, Yang, H. Beyond willingness to pay: Uncovering underlying factors for Urban Air Mobility consideration and adoption. (Under review, major revision at *Transportation Research Part A: Policy and Practice*.)
